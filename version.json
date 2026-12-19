@@ -1,7 +1,7 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "QuarkNetdisk Download": "https://pan.quark.cn/s/16d412797c0d",
   "QuarkNetdisk Share Code":"/~2eab3d5qMP~:/",
   "QuarkNetdisk Extraction Code":"vJSB",
-  "notes": "版本检查界面调整：优化布局与控件位置，移除打开下载页按钮，底部增加作者 LightStones 与酷安 @LightStones。版本校验：应用版本必须与服务器最新版本一致才可进入；校验通过后保存当前版本号到本地，连不上服务器时本地有记录仍可离线进入。"
+  "notes": "新增启动公告与免责声明确认（同意后进入提权界面）；公告读取仓库 README.md。离线进入后后台持续尝试连接服务器，版本不一致即阻止并提示版本过旧。卡密验证优先校验 GitHub KeyWord.txt 的公告卡密（第一行卡密、第二行到期日期）。"
 }
