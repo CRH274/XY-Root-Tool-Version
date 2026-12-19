@@ -1,7 +1,7 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "QuarkNetdisk Download": "https://pan.quark.cn/s/16d412797c0d",
   "QuarkNetdisk Share Code":"/~2eab3d5qMP~:/",
   "QuarkNetdisk Extraction Code":"vJSB",
-  "notes": "新增启动公告与免责声明确认（同意后进入提权界面）；公告读取仓库 README.md。离线进入后后台持续尝试连接服务器，版本不一致即阻止并提示版本过旧。卡密验证优先校验 GitHub KeyWord.txt 的公告卡密（第一行卡密、第二行到期日期）。"
+  "notes": "公告与免责声明页新增服务器版本 / 当前版本显示；无法连接服务器时公告区显示「无法连接，无法获取公告」；卡密支持多组有效期（单数行卡密、双数行到期日期）；界面文案精简。"
 }
